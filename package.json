@@ -23,7 +23,7 @@
     "@adonisjs/ace": "5.1.0",
     "@adonisjs/ally": "2.1.2",
     "@adonisjs/auth": "3.0.7",
-    "@adonisjs/bodyparser": "2.0.9",
+    "@adonisjs/bodyparser": "11.1.1",
     "@adonisjs/cors": "1.0.7",
     "@adonisjs/fold": "4.1.0",
     "@adonisjs/framework": "5.0.13",
